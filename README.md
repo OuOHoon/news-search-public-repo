@@ -23,8 +23,7 @@
 
 스크립트 실행 시 아래와 같은 형태로 뉴스 요약 이메일이 발송됩니다.
 
-![이메일 수신 예시](assets/email_example.png)
-
+<img src="assets/email_example.png" alt="이메일 수신 예시" width="400" height="500">
 ## 사용 기술
 
 -   **Language**: Python 3.10
